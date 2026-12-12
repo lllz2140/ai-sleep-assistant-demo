@@ -1,0 +1,153 @@
+{
+  "P01": {
+    "current_value": {
+      "minutes": 74,
+      "ratio": 0.1762
+    },
+    "personal_baseline": {
+      "available": true,
+      "duration_median": 74.5,
+      "duration_q1": 73.8,
+      "duration_q3": 76.0,
+      "ratio_median": 0.1773,
+      "ratio_q1": 0.1722,
+      "ratio_q3": 0.1795,
+      "valid_nights": 8,
+      "window_days": 14
+    },
+    "personalized_interpretation": {
+      "text": "您的深睡时长与占比均处于个人近期典型区间内。相较于基线的轻微下降属于典型的单晚波动。",
+      "evidence_refs": [
+        "grounding_facts.range_position",
+        "grounding_facts.change",
+        "grounding_facts.persistence"
+      ]
+    },
+    "recommended_question": {
+      "question_id": "DS01",
+      "intent": "understand_optimal_amount",
+      "text": "深睡是不是越多越好？",
+      "context_source": "data_only"
+    },
+    "answer": {
+      "question_id": "DS01",
+      "text": "深睡并不是越多越好。现有资料不支持把某一个固定比例作为所有成年人的最优目标，因为深睡时长和占比会随年龄、个体及不同夜晚自然变化。整体睡眠不能由单一睡眠阶段定义，理解整体睡眠质量还需结合总睡眠时间、睡眠连续性、醒后的恢复感以及白天的状态。",
+      "evidence_refs": [],
+      "knowledge_refs": [
+        "K-DS-AMOUNT-01",
+        "K-SLEEP-QUALITY-01"
+      ]
+    }
+  },
+  "P03": {
+    "current_value": {
+      "minutes": 45,
+      "ratio": 0.1071
+    },
+    "personal_baseline": {
+      "available": true,
+      "duration_median": 74.5,
+      "duration_q1": 73.8,
+      "duration_q3": 76.0,
+      "ratio_median": 0.1773,
+      "ratio_q1": 0.1722,
+      "ratio_q3": 0.1795,
+      "valid_nights": 8,
+      "window_days": 14
+    },
+    "personalized_interpretation": {
+      "text": "本次深睡时长与占比均低于您的个人近期典型区间，较个人基线有明显下降。这在近期观察中属于偶发波动，尚未形成持续趋势。",
+      "evidence_refs": [
+        "grounding_facts.range_position",
+        "grounding_facts.change",
+        "grounding_facts.persistence"
+      ]
+    },
+    "recommended_question": {
+      "question_id": "DS21",
+      "intent": "understand_single_night_implication",
+      "text": "单晚深睡偏低，为什么不一定意味着这一晚的睡眠质量变差了？",
+      "context_source": "data_only"
+    },
+    "answer": {
+      "question_id": "DS21",
+      "text": "单晚深睡偏低不一定意味着这一晚的整体睡眠质量变差。因为单晚的睡眠阶段记录同时包含自然的夜间波动与设备估算误差，且您这次的偏低属于偶发波动，尚未形成稳定趋势，不能仅凭单晚结果直接判断睡眠质量下降。评估整体睡眠还需要结合总睡眠时间、睡眠连续性以及醒后的恢复感和日间状态来综合看待。",
+      "evidence_refs": [
+        "grounding_facts.range_position",
+        "grounding_facts.persistence"
+      ],
+      "knowledge_refs": [
+        "K-DS-NIGHT-01",
+        "K-SLEEP-QUALITY-01"
+      ]
+    }
+  },
+  "P04": {
+    "current_value": {
+      "minutes": 45,
+      "ratio": 0.1071
+    },
+    "personal_baseline": {
+      "available": true,
+      "duration_median": 74.5,
+      "duration_q1": 67.2,
+      "duration_q3": 76.2,
+      "ratio_median": 0.1756,
+      "ratio_q1": 0.1576,
+      "ratio_q3": 0.1808,
+      "valid_nights": 8,
+      "window_days": 14
+    },
+    "personalized_interpretation": {
+      "text": "您的深睡时长与占比均低于个人近期典型区间，且在近4晚中有3晚呈现此偏低状态。",
+      "evidence_refs": [
+        "grounding_facts.range_position",
+        "grounding_facts.persistence"
+      ]
+    },
+    "recommended_question": {
+      "question_id": "DS15",
+      "intent": "understand_repeated_change_implication",
+      "text": "深睡近期多次低于个人水平，就说明睡眠质量变差了吗？",
+      "context_source": "data_only"
+    },
+    "answer": {
+      "question_id": "DS15",
+      "text": "不能仅凭深睡近期多次偏低就断定整体睡眠质量变差。近4晚中有3晚低于个人典型区间，这种重复变化比单晚结果更能提示近期的记录模式发生了变化，但它仍只是设备记录的趋势。要判断整体睡眠质量，还需要结合总睡眠时间、睡眠连续性，以及醒后的恢复感和白天的精神状态来综合评估。",
+      "evidence_refs": [
+        "grounding_facts.range_position",
+        "grounding_facts.persistence"
+      ],
+      "knowledge_refs": [
+        "K-DS-TREND-01",
+        "K-SLEEP-QUALITY-01"
+      ]
+    }
+  },
+  "P05": {
+    "current_value": {
+      "minutes": 55,
+      "ratio": 0.1774
+    },
+    "personal_baseline": {
+      "available": true,
+      "duration_median": 74.5,
+      "duration_q1": 73.8,
+      "duration_q3": 76.0,
+      "ratio_median": 0.1773,
+      "ratio_q1": 0.1722,
+      "ratio_q3": 0.1795,
+      "valid_nights": 8,
+      "window_days": 14
+    },
+    "personalized_interpretation": {
+      "text": "昨晚您的深睡时长略低于个人近期典型区间，深睡占比则处于典型区间内。这种时长偏低的情况目前更接近单晚波动。",
+      "evidence_refs": [
+        "grounding_facts.range_position",
+        "grounding_facts.persistence"
+      ]
+    },
+    "recommended_question": null,
+    "answer": null
+  }
+}

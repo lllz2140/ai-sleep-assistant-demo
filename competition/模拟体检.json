@@ -1,0 +1,13 @@
+{
+  "id":"DEMO-01",
+  "synthetic":true,
+  "date":"2026-11-12",
+  "age":45,
+  "sex":"女",
+  "height_cm":163,
+  "weight_kg":67,
+  "sbp":138,
+  "dbp":86,
+  "pulse":74,
+  "followup":"复测血压"
+}
